@@ -1,4 +1,4 @@
-**I strongly recommend watching the video at https://drive.google.com/file/d/1TpMX7t-oH53VLJQHD6hzTrM6rMbeMmNX/view for an overview of the project.** See "INFO_I_492_Thesis_Paper_Final_Draft - Repository Version.pdf" for the entire Senior Thesis.
+**I strongly recommend watching this video for an overview of the project:** https://drive.google.com/file/d/1TpMX7t-oH53VLJQHD6hzTrM6rMbeMmNX/view. See "INFO_I_492_Thesis_Paper_Final_Draft - Repository Version.pdf" for the entire Senior Thesis.
 
 This thesis was done for a Bachelor's in data science at Indiana University East.
 
