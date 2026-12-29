@@ -1568,7 +1568,7 @@ df.imputed <- lapply(rhfs.imputed.all, \(x)
 )
 ```
 
-```{r 5 Best Multi-unit Models}
+```{r Multi-unit Models}
 # ==============================================================================
 # 5 Best Multi-unit Models (Non-Imputed `df` — 6 Competing Inferential Ideas)
 # Inserts into `{r 5 Best Multi-unit Models}` immediately after `Survey Data Setup`
@@ -2543,7 +2543,7 @@ cat("\n=== SAME-CONTROLPUF MEDIATOR SHIFT AUDIT (IDEA 1 vs REJ 4) ===\n")
 print(ni_rej4_mediator_shift, width = Inf)
 ```
 
-```{r 5 Best Multi-unit Models—Imputed}
+```{r Multi-unit Models—Imputed}
 # ==============================================================================
 # 5 Best Multi-unit Models—Imputed (6 Distinct, Defensible Inferential Ideas)
 # Built strictly on top of `df.imputed` from preceding chunks (never overwritten)
