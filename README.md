@@ -1,5 +1,5 @@
-**I strongly recommend** watching the video at https://drive.google.com/file/d/1TpMX7t-oH53VLJQHD6hzTrM6rMbeMmNX/view for an overview of the project.
+**I strongly recommend watching the video at https://drive.google.com/file/d/1TpMX7t-oH53VLJQHD6hzTrM6rMbeMmNX/view for an overview of the project.** See "INFO_I_492_Thesis_Paper_Final_Draft - Repository Version.pdf" for the entire Senior Thesis.
 
-This Senior Thesis was done for a Bachelor's in data science at Indiana University East.
+This thesis was done for a Bachelor's in data science at Indiana University East.
 
 If one wishes to replicate the results, all relevant information or data about the Rental Housing Finance Survey 2024 should be present in this link's children: https://www.census.gov/programs-surveys/rhfs.html
